@@ -1,0 +1,12 @@
+# Compiled classes
+bin/
+*.class
+
+# IDE and build files
+.classpath
+.project
+.settings/
+
+# Logs and temporary files
+*.log
+temp*
